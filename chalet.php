@@ -150,10 +150,11 @@ require __DIR__ . '/inc/head.php';
 
     <h2>Tarifs 2026/2027</h2>
     <div class="prose-callout">
-      <p><strong>Adhésion&nbsp;:</strong> 10&nbsp;€ par groupe (quel que soit le nombre de participants)</p>
-      <p><strong>Nuitée&nbsp;:</strong> 289&nbsp;€ par nuit jusqu'à 17 personnes</p>
-      <p><strong>Au-delà de 17 personnes&nbsp;:</strong> 289&nbsp;€ + 17&nbsp;€/jour/personne supplémentaire (dans la limite de 25)</p>
-      <p class="muted" style="margin-top: 0.5rem;">+ Taxe de séjour, uniquement pour les adultes.</p>
+      <p><strong>Adhésion&nbsp;:</strong> 10&nbsp;€ par groupe (quel que soit le nombre de participants), valable un an. Les MJC de Grenoble, membres de l'union, n'ont pas d'adhésion à régler.</p>
+      <p><strong>Association (dont les MJC)&nbsp;:</strong> 17&nbsp;€ par personne et par nuit</p>
+      <p><strong>Particulier&nbsp;:</strong> 20&nbsp;€ par personne et par nuit pour un séjour qui commence à partir du 1<sup>er</sup>&nbsp;janvier 2027 (17&nbsp;€ avant)</p>
+      <p><strong>Minimum facturé&nbsp;:</strong> 17 personnes, soit 289&nbsp;€ la nuit (340&nbsp;€ pour un particulier à partir de 2027). Au-delà, chaque personne en plus est facturée au même tarif, dans la limite de 25 personnes.</p>
+      <p class="muted" style="margin-top: 0.5rem;">+ Taxe de séjour, uniquement pour les adultes (les mineurs en sont exonérés)&nbsp;: 5&nbsp;% du prix de la nuitée, soit 0,85&nbsp;€ par adulte et par nuit à 17&nbsp;€, 1&nbsp;€ à 20&nbsp;€.</p>
     </div>
 
     <h2>Réservations</h2>

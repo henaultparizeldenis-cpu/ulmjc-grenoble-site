@@ -54,7 +54,7 @@
           <a href="mailto:ulmjc.gre@free.fr">ulmjc.gre@free.fr</a>
         </p>
         <p class="muted" style="font-size: 0.95rem;">
-          Adhésion 10&nbsp;€ par groupe, puis 289&nbsp;€ la nuitée jusqu'à 17 personnes.
+          Adhésion 10&nbsp;€ par groupe, puis 17&nbsp;€ par personne et par nuit (20&nbsp;€ pour un particulier à partir du 1<sup>er</sup>&nbsp;janvier 2027), 17 personnes facturées au minimum.
           Voir la page <a href="chalet.php">Chalet</a> pour la grille tarifaire complète.
         </p>
 
