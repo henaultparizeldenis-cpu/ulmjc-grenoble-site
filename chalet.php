@@ -169,16 +169,7 @@ require __DIR__ . '/inc/head.php';
 
     <h2>Restauration</h2>
     <p>
-      La cuisine équipée du chalet vous permet de gérer vos propres repas. Vous pouvez aussi faire appel
-      au traiteur partenaire <strong>« Verveine Citron »</strong>&nbsp;:
-    </p>
-    <ul>
-      <li>📞 06 14 58 68 23</li>
-      <li>✉️ <a href="mailto:verv.citron@gmail.com">verv.citron@gmail.com</a></li>
-      <li>Réservation au plus tard 10 jours avant l'arrivée.</li>
-    </ul>
-    <p class="muted" style="font-size: 0.92rem;">
-      <em>Cette prestation est proposée à titre indicatif et relève d'un prestataire extérieur, sans engagement ni responsabilité du chalet.</em>
+      La cuisine équipée du chalet vous permet de gérer vos propres repas.
     </p>
 
     <h2>Accès et services à proximité</h2>

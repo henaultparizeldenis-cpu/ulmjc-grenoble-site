@@ -82,15 +82,6 @@
           38350 La Morte, Alpe du Grand Serre<br>
           <span class="muted">À 45 min de Grenoble (Isère)</span>
         </p>
-
-        <h3 style="margin-top: 2.5rem;">Traiteur partenaire</h3>
-        <p>
-          <strong>Verveine Citron</strong>&nbsp;: sur réservation 10 j avant l'arrivée<br>
-          📞 <a href="tel:+33614586823">06 14 58 68 23</a> · ✉️ <a href="mailto:verv.citron@gmail.com">verv.citron@gmail.com</a>
-        </p>
-        <p class="muted" style="font-size: 0.88rem;">
-          <em>Prestataire extérieur indépendant&nbsp;: l'association ne gère pas la prestation.</em>
-        </p>
       </div>
 
       <div>
